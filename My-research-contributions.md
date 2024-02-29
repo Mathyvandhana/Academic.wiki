@@ -1,16 +1,16 @@
-Publications# 
-Published# 
+# Publications 
+## Published
 1. Sannasi, M.V., Kyritsis, M. and Gray, K.L. (2023) ‘What does a typical CNN “see” in an emotional facial image?’, Proceedings of the 9th World Congress on Electrical Engineering and Computer Systems and Sciences (EECSS’23) [Preprint]. doi:10.11159/mvml23.114. 
 
-Submitted## 
+## Submitted
 1. Dube, D.Y., Sannasi, M.V., Kyritsis, M. and Gulliver, R.S, Facial Emotion Recognition from Feature Loss Media: Human versus Machine Learning Algorithms. _Submitted._
 2. Sannasi, M.V., Haralabopoulos, G., Kyritsis, M. and Gray, K.L., Investigating the efficiency of convolutional neural network frameworks in an artificial emotion recognition task in the presence of information loss: Is less more explainable?. _Submitted._
 
-Being prepared
+## Being prepared
 1. Sannasi, M.V., Feredoes, E., Kyritsis, M. and Gray, K.L., Emotion prediction behaviours of human participants in the presence of information loss. _Being prepared for Psychological Research Journal._
 2. Kwon, H.R., Sannasi, M.V. and Pain, K. Conceptualising the Recursive Relationships among Urban Development, Physical Activity, and Health Using Agent-based Modelling. _Being prepared for Health and Place._
 
-Conferences# 
+# Conferences 
 1. Presenter (poster) of “Do Artificial Intelligence (AI) algorithms and humans see an emotion in faces in the same way?”, British Association of Cognitive Neuroscience (BACN) Conference. Royal Welsh College of Music & Drama, Cardiff. September 12, 2023.
 2. Co-presenter of “Conceptualising the Recursive Relationship among Urban Development, Physical Activity, and Health Using Agent-based Modelling”, Special Track: Creating useful models for public health decision-making. Social Simulation Conference (SSC). University of Glasgow. September 4-8, 2023 (virtual).
 3. Presenter and Best paper awardee of “What Does A Typical CNN “See” In An Emotional Facial Image?”, 9th International Conference on Machine Vision and Machine Learning (MVML 2023). 9th World Congress on Electrical Engineering and Computer Systems and Sciences (EECSS’23). Brunel University London. August 3-5, 2023.
@@ -23,7 +23,7 @@ Conferences#
 10. Presenter of ““Affective Computing: Detecting Emotional Facial Expressions and Classifying User Affective State (concept)”. Annual presentation. Department of Business Informatics Systems and Accounting, University of Reading. June 27, 2022.
 11. Presenter in “Research Life in Pictures” and “Research Image” categories. Doctoral Researcher Conference. Graduate School, University of Reading. June 15, 2022.
 
-Academic activities
+# Academic activities
 
 Sep 2022 – Nov 2023	
 PhD Informatics Representative
